@@ -1,8 +1,8 @@
 class Wta < Formula
   desc "Harness for parallel AI coding agents in isolated git worktrees + tmux"
   homepage "https://github.com/zakrad/wta"
-  url "https://github.com/zakrad/wta/archive/refs/tags/v0.4.4.tar.gz"
-  sha256 "29002d7ffdb25b5b9b00095aa729d7f1f101e48a87fb7c0910a5a6736beddabb"
+  url "https://github.com/zakrad/wta/archive/refs/tags/v0.4.5.tar.gz"
+  sha256 "214d5d1ffd7eaba2d2822e66c0346abdd5a9626310691444da4e362c6cb7415f"
   license "MIT"
   head "https://github.com/zakrad/wta.git", branch: "main"
 
